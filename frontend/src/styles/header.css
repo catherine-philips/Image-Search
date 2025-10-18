@@ -1,0 +1,21 @@
+.profile-container {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+  }
+  
+  .profile-container .avatar {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: #facc15;
+    color: #1e3a8a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+  }
+  

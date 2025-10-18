@@ -1,0 +1,166 @@
+{
+  "tables": {
+    "finalTaggedData": {
+      "columns": [
+        "File Name",
+        "URL",
+        "Player Name",
+        "DateTimeOriginal",
+        "Date",
+        "TimeOfDay",
+        "NoOfFaces",
+        "Focus",
+        "Shot Type",
+        "event_type",
+        "apparel",
+        "mood",
+        "action",
+        "location",
+        "jersey_color",
+        "apparels_seen",
+        "crowd_present",
+        "caption",
+        "brands_and_logos",
+        "Make",
+        "Model",
+        "Copyright",
+        "Photographer"
+      ],
+      "sample_rows": [
+        {
+          "File Name": "JSA00457.jpg",
+          "URL": "https://drive.google.com/file/d/1FBZ2_Wd34L5_Jj5Y2_8P3-mfeO1J3ie0/view?usp=drivesdk",
+          "Player Name": "p13",
+          "DateTimeOriginal": "2025-01-08 11:01:00",
+          "Date": "2025-01-08",
+          "TimeOfDay": "Morning",
+          "NoOfFaces": "1",
+          "Focus": "Solo,Alone",
+          "Shot Type": "Wide shot",
+          "event_type": "e1",
+          "apparel": "Practice Jersey",
+          "mood": "Relaxed",
+          "action": "Batting",
+          "location": "Practice nets",
+          "jersey_color": "Green with a lime green pattern",
+          "apparels_seen": "x`",
+          "crowd_present": "No",
+          "caption": "Two cricket players converse on the field during a practice session displaying their camaraderie.",
+          "brands_and_logos": "{Betway, Mahindra, Peach Payments,Joburg Super Kings,FedEx,Betway,SA20}",
+          "Make": "SONY",
+          "Model": "ILCE-7M4",
+          "Copyright": "CHENNAI SUPER KINGS",
+          "Photographer": "Siddharth K"
+        },
+        {
+          "File Name": "JSA00463.jpg",
+          "URL": "https://drive.google.com/file/d/1SliFbeo44woexfws7-UIBlv5f01CAU-w/view?usp=drivesdk",
+          "Player Name": "p4",
+          "DateTimeOriginal": "2025-01-08 11:02:00",
+          "Date": "2025-01-08",
+          "TimeOfDay": "Morning",
+          "NoOfFaces": "1",
+          "Focus": "Solo,Alone",
+          "Shot Type": "Wide shot",
+          "event_type": "e1",
+          "apparel": "Practice Jersey",
+          "mood": "Focused",
+          "action": "Batting",
+          "location": "Practice nets",
+          "jersey_color": "Green with white accents",
+          "apparels_seen": "Helmet, gloves, pads, jersey, trousers, shoes",
+          "crowd_present": "No",
+          "caption": "A cricketer prepares to strike a ball during a practice session.",
+          "brands_and_logos": "{Betway, Mahindra, Peach Payments,Joburg Super Kings,FedEx,Betway,SA20}",
+          "Make": "SONY",
+          "Model": "ILCE-7M4",
+          "Copyright": "CHENNAI SUPER KINGS",
+          "Photographer": "Siddharth K"
+        },
+        {
+          "File Name": "JSA00475.jpg",
+          "URL": "https://drive.google.com/file/d/11WTyEMZPpPguKAKjL-8RxNBm8cnzK7yE/view?usp=drivesdk",
+          "Player Name": "p4",
+          "DateTimeOriginal": "2025-01-08 11:02:00",
+          "Date": "2025-01-08",
+          "TimeOfDay": "Morning",
+          "NoOfFaces": "1",
+          "Focus": "Solo,Alone",
+          "Shot Type": "Wide shot",
+          "event_type": "e1",
+          "apparel": "Practice Jersey",
+          "mood": "Focused",
+          "action": "Batting",
+          "location": "Practice nets",
+          "jersey_color": "Green with a diamond pattern",
+          "apparels_seen": "Helmet (yellow), batting gloves, pads (yellow), trousers (white), jersey (green)",
+          "crowd_present": "No",
+          "caption": "A cricketer powerfully drives a ball with focus and determination.",
+          "brands_and_logos": "{Betway, Mahindra, Peach Payments,Joburg Super Kings,FedEx,Betway,SA20}",
+          "Make": "SONY",
+          "Model": "ILCE-7M4",
+          "Copyright": "CHENNAI SUPER KINGS",
+          "Photographer": "Siddharth K"
+        }
+      ]
+    },
+    "reference_tables": {
+      "Players": [
+  { "player_id": "p1", "Player Name": "BEURAN HENDRICKS" },
+  { "player_id": "p2", "Player Name": "DAVID WIESE" },
+  { "player_id": "p3", "Player Name": "DONOVAN FERREIRA" },
+  { "player_id": "p4", "Player Name": "DEVON CONWAY" },
+  { "player_id": "p5", "Player Name": "DOUG BRACEWELL" },
+  { "player_id": "p6", "Player Name": "ERIC SIMONS" },
+  { "player_id": "p7", "Player Name": "EVAN JONES" },
+  { "player_id": "p8", "Player Name": "FAF DU PLESSIS" },
+  { "player_id": "p9", "Player Name": "GERALD COETZEE" },
+  { "player_id": "p10", "Player Name": "HARDUS VILJOEN" },
+  { "player_id": "p11", "Player Name": "IMRAN TAHIR" },
+  { "player_id": "p12", "Player Name": "JONNY BAIRSTOW" },
+  { "player_id": "p13", "Player Name": "JP KING" },
+  { "player_id": "p14", "Player Name": "KASI VISWANATHAN" },
+  { "player_id": "p15", "Player Name": "LAKSHMI NARAYANAN" },
+  { "player_id": "p16", "Player Name": "LEUS DU PLOOY" },
+  { "player_id": "p17", "Player Name": "LUTHO SIPAMLA" },
+  { "player_id": "p18", "Player Name": "MAHEESH THEEKSHANA" },
+  { "player_id": "p19", "Player Name": "MATHEESHA PATHIRANA" },
+  { "player_id": "p20", "Player Name": "MOEEN ALI" },
+  { "player_id": "p21", "Player Name": "SANJAY NATARAJAN" },
+  { "player_id": "p22", "Player Name": "SIBONELO MAKHANYA" },
+  { "player_id": "p23", "Player Name": "STEPHEN FLEMING" },
+  { "player_id": "p24", "Player Name": "TABRAIZ SHAMSI" },
+  { "player_id": "p25", "Player Name": "TOMMY SIMSEK" },
+  { "player_id": "p26", "Player Name": "TSHEPO MOREKI" },
+  { "player_id": "p27", "Player Name": "WIHAN LUBBE" }
+                ],
+      "Event": [
+        {
+          "event_id": "e1",
+          "event_name": "Practice"
+        },
+        {
+          "event_id": "e2",
+          "event_name": "Match"
+        },
+        {
+          "event_id": "e3",
+          "event_name": "Promotional Event"
+        },
+        {
+          "event_id": "e4",
+          "event_name": "Fan engagement"
+        },
+        {
+          "event_id": "e5",
+          "event_name": "Press Meet"
+        },
+        {
+          "event_id": "e6",
+          "event_name": "Others"
+        }
+      ]
+
+    }
+  }
+}

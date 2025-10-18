@@ -1,0 +1,113 @@
+.login-container {
+  display: flex;
+  height: 100vh;
+  width: 100%;
+  font-family: 'Poppins', sans-serif;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #facc15 0%, #fde047 40%, #0066FF 100%);
+}
+
+/* Login card centered */
+.login-card {
+  background-color: white;
+  border-radius: 36px;
+  padding: 40px;
+  width: 90%;
+  max-width: 400px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+
+/* Logo centered */
+.login-logo {
+  margin-bottom: 0px;
+  display: flex;
+  justify-content: center;
+}
+
+.login-logo img {
+  height: 130px;
+}
+
+/* Headings */
+h1 {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 700;
+  color: #222;
+}
+
+h2 {
+  margin: 0px 0 30px;
+  font-size: 18px;
+  font-weight: 500;
+  color: #666;
+}
+
+/* Inputs */
+.input-group {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.input-icon {
+  position: absolute;
+  left: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+input {
+  width: 100%;
+  padding: 15px 15px 15px 45px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+/* Button */
+.login-button {
+  width: 100%;
+  padding: 15px;
+  background-color: #0066FF;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background 0.3s ease;
+}
+
+.login-button:hover {
+  background-color: #0052cc;
+}
+
+/* Forgot password + toggle */
+.forgot-password {
+  margin: 20px 0;
+}
+
+.forgot-password a {
+  color: #666;
+  text-decoration: none;
+}
+
+.toggle-mode {
+  margin-top: 20px;
+}
+
+.toggle-mode a,
+.link-button {
+  color: #0066FF;
+  font-weight: 600;
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-decoration: underline;
+  padding: 0;
+  font-size: 1rem;
+}
